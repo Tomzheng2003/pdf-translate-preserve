@@ -1,0 +1,21 @@
+# Runtime artifacts produced by the skill scripts
+spans.json
+strings.txt
+translations.json
+_qa_*.png
+*_CN.pdf
+*_bilingual.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
